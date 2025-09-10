@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>李建宇个人作品集</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav>
+        <div class="container">
+            <h1 class="logo">李建宇的作品集</h1>
+            <div class="nav-links">
+                <a href="#projects" class="nav-link">项目展示</a>
+                <a href="#certificates" class="nav-link">荣誉证书</a>
+                <a href="#about" class="nav-link">关于我</a>
+            </div>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 英雄区域 -->
+    <header class="hero">
+        <div class="container">
+            <h2>欢迎来到我的作品集</h2>
+            <p>展示我的项目与成就</p>
+            <a href="#projects" class="btn">查看作品</a>
+        </div>
+    </header>
+
+    <!-- 项目展示区域 -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">项目展示</h2>
+            <div class="project-grid">
+                <!-- 项目图片将通过JavaScript动态生成 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 荣誉证书区域 -->
+    <section id="certificates" class="certificates">
+        <div class="container">
+            <h2 class="section-title">荣誉证书</h2>
+            <div class="certificate-grid">
+                <!-- 证书图片将通过JavaScript动态生成 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我区域 -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">关于我</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>我是一名充满创造力和热情的车辆工程专业本科生，拥有丰富的项目经验和多项荣誉认证。这个作品集展示了我在大学生涯中完成的代表性项目和获得的荣誉证书。</p>
+                    <p>通过这些作品，您可以了解到我的专业能力、创新思维和解决问题的方法。如果您对我的作品感兴趣或有任何合作意向，请随时与我联系。</p>
+                    <p>联系邮箱：13385522028@163.com</p>
+                    <p>联系电话：13385522028</p>
+                    <p>联系微信：yjl13385522028</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 个人作品集. 保留所有权利。</p>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-weixin"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 图片查看器模态框 -->
+    <div class="modal" id="imageModal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="modalImage">
+        <div class="caption" id="modalCaption"></div>
+    </div>
+</body>
+</html>
